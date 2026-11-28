@@ -1,0 +1,29 @@
+[
+    {
+        "employee_id":"EMP001",
+        "total_leaves":24,
+        "used_leaves":8,
+        "remaining_leaves": 16,
+        "leave_history":[
+            {
+                "date":"2026-02-10",
+                "days": 3,
+                "status": "approved"
+            }
+        ]
+    },
+    {
+        "employee_id":"EMP002",
+        "total_leaves":24,
+        "used_leaves":10,
+        "remaining_leaves":14,
+        "leave_history":[]
+    },
+    {
+        "employee_id":"EMP003",
+        "total_leaves": 24,
+        "used_leaves":6,
+        "remaining_leaves":18,
+        "leave_history":[]
+    }
+]

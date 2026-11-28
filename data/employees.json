@@ -1,0 +1,23 @@
+[
+    {
+        "employee_id": "EMP001",
+        "name" : "Arun Kumar",
+        "department":"Engineering",
+        "designation": "Python Developer",
+        "email" : "arun@company.com"
+    },
+    {
+        "employee_id": "EMP002",
+        "name": "Priya Nayar",
+        "department":"HR Executive",
+        "designation": "HR Executive",
+        "email": "priya@companny.com"
+    },
+    {
+        "employee_id":"EMP003",
+        "name": "Rahul Menon",
+        "department": "Finance",
+        "designation": "Financial analyst",
+        "email": "rahul@company.com"
+    }
+]
