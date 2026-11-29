@@ -5,7 +5,6 @@ from agents.primary_agent import ask_hr_agent
 
 
 async def main():
-
     print("=" * 50)
     print("ENTERPRISE HR AI ASSISTANT")
     print("=" * 50)
@@ -16,7 +15,7 @@ async def main():
 
     response = await ask_hr_agent(question)
 
-    print("HR ASSISTANT:")
+    print("\nHR ASSISTANT:")
     print(response)
 
 
