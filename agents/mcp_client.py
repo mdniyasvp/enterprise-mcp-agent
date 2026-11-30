@@ -30,7 +30,7 @@ async def call_mcp_tool(tool_name: str, arguments:dict):
         )
 
         if result.is_error:
-            raise RuntimeError(str(result.conntent))
+            raise RuntimeError(str(result.content))
         if result.structured_content is not None:
             return json.dumps(
                 result.structured_content,
